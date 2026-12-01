@@ -232,7 +232,7 @@ function buildVehicleSprites(){
     R(28,20,10,1,'#4a7a2a');
     R(6,20,26,14,'#3f6e2c');R(6,20,26,2,'#2c4f1e');R(10,25,3,3,'#6fa84a');R(24,27,3,3,'#6fa84a');wheelSide(R,E,18,35,8,'#2c4f1e','#5a8a3a','#a0c070');
     R(15,10,9,12,'#2f6b35');R(17,4,7,7,'#f0c8a0');R(16,3,9,4,'#d9823b');R(15,5,3,13,'#d9823b');R(22,13,6,3,'#2f6b35');}))};
-  // ---- PRIOPIO ----
+  // ---- PRAIOPIO ----
   SP.priopio={back:mk(48,44,(g,R,E)=>{
     R(4,34,5,9,'#2a1a10');R(39,34,5,9,'#2a1a10');
     for(let y=20;y<41;y++){const t=(y-20)/20;const ins=t*t*9;R(6+ins,y,36-2*ins,1,(y%4==0)?'#4a2e18':'#6b4423')}R(6,20,36,2,'#8a5a2e');
@@ -407,7 +407,7 @@ function buildBackViews(){
     // Kopf und Zöpfe
     E(48,22,9,9,'#d9823b');R(42,16,12,2,'#e8964a');R(40,22,2,6,'#c06a28');R(54,22,2,6,'#c06a28');
     for(const bx of [41,51])for(let y=28;y<54;y+=4){R(bx,y,5,2,'#e8964a');R(bx,y+2,5,2,'#c06a28')}R(41,54,5,2,'#2f6b35');R(51,54,5,2,'#2f6b35');R(42,56,3,3,'#d9823b');R(52,56,3,3,'#d9823b')});
-  // ---------- PRIOPIO: Dreispitz mit Feder, langes Haar, roter Rock, Äffchen, Beiboot mit Heckwagen ----------
+  // ---------- PRAIOPIO: Dreispitz mit Feder, langes Haar, roter Rock, Äffchen, Beiboot mit Heckwagen ----------
   SP.priopio.back=mk(96,88,(g,R,E)=>{
     // Mast mit Piratenflagge
     R(20,2,2,44,'#5a3a1e');R(22,3,16,11,'#111');R(28,5,4,4,'#e8e0d0');R(27,10,1,1,'#e8e0d0');R(32,10,1,1,'#e8e0d0');R(29,9,2,1,'#111');
@@ -417,7 +417,7 @@ function buildBackViews(){
     for(let y=44;y<82;y++){const t=(y-44)/38;const ins=t*t*16;R(8+ins,y,80-2*ins,1,(y%5===0)?'#4a2e18':(y%5===1?'#7a5030':'#6b4423'))}
     R(8,44,80,3,'#8a5a2e');R(8,44,80,1,'#c9a040');R(40,54,16,10,'#4a2e18');R(42,56,5,6,'#e8c040');R(49,56,5,6,'#e8c040');R(40,64,16,1,'#c9a040');
     R(80,26,2,20,'#5a3a1e');R(78,22,6,6,'#3a2a1a');R(79,23,4,4,'#f0d060');
-    // Priopio: roter Rock mit Gürtel
+    // Praiopio: roter Rock mit Gürtel
     trap(R,48,24,50,24,36,'#9a2a24');for(let y=28;y<50;y++){R(48-(24+(y-24)*12/26)/2,y,2,1,'#b83a30')}R(36,40,24,4,'#3a2010');R(46,40,4,4,'#c9a040');
     R(46,24,4,16,'#7a1a18');R(22,26,8,12,'#9a2a24');R(66,26,8,12,'#9a2a24');R(23,36,6,4,'#c89a78');R(67,36,6,4,'#c89a78');
     // lange Haare
@@ -797,14 +797,14 @@ const DRIVERS=[
  {id:'vod',name:'Vod',ride:'Schwerer, dunkler Streitwagen mit Rappe',t:7,a:7,l:7,r:7,snd:'hooves',satz:'„Hat irgendwer ernsthaft etwas anderes erwartet? Applaus, bitte – für mich.“'},
  {id:'neroli',name:'Neroli',ride:'Hexenbesen, knapp über dem Boden',t:7,a:7,l:8,r:6,snd:'broom',satz:'„Wie ich schon vor dem Start sagte: Ein Besen wird grundsätzlich unterschätzt.“'},
  {id:'merida',name:'Merida',ride:'Rankenwagen, von einem Hirsch gezogen',t:6,a:8,l:7,r:7,snd:'hooves',satz:'„Danke an meinen Hirsch, an den Wald und an alle, die fair gefahren sind!“'},
- {id:'priopio',name:'Priopio',ride:'Beiboot auf Rädern, Äffchen an Bord',t:8,a:6,l:7,r:7,snd:'boat',satz:'„Arr! Ob zu Wasser oder zu Lande – Priopio kennt nur eine Richtung: vorne!“'},
+ {id:'priopio',name:'Praiopio',ride:'Beiboot auf Rädern, Äffchen an Bord',t:8,a:6,l:7,r:7,snd:'boat',satz:'„Arr! Ob zu Wasser oder zu Lande – Praiopio kennt nur eine Richtung: vorne!“'},
  {id:'alrigio',name:'Alrigio',ride:'Bunter aranischer Streitwagen mit zwei Schimmeln',t:7,a:8,l:7,r:6,snd:'hooves',satz:'„Abkürzung? Welche Abkürzung? Schnell sein hab ich in den Niederhöllen gelernt – da bleibt man nicht gern stehen.“'},
  {id:'dolgrin',name:'Dolgrin',ride:'Grubenlore',t:8,a:6,l:6,r:8,snd:'rumble',satz:'„Wo bin ich eigentlich langgefahren? Egal – Erster! Wo ist das Bier?“'},
  {id:'zarion',name:'Zarion',ride:'Knochenkarren mit zwei Skelettpferden',t:7,a:6,l:8,r:7,snd:'hooves',satz:'„Ein Sieg über Narren ist kaum der Rede wert. Und doch – wie köstlich.“'},
  {id:'muhalla',name:'Muhalla',ride:'Fliegender Teppich',t:8,a:7,l:7,r:6,snd:'broom',satz:'„Vod, hast du das gesehen? Bald bin ich so schnell wie du!“'}];
 const LOCKED=[];
 const TAFELN=['Die Abenteuer sind bestanden, die Schwerter ruhen. Doch eine Frage ist noch offen: Wer von uns ist der Schnellste?',
- '„Wir fahren in Malqis!“, ruft Muhalla. – „Unsinn, in Sylla!“, brummt Priopio. – „In Boronsberg natürlich“, sagt Vod.',
+ '„Wir fahren in Malqis!“, ruft Muhalla. – „Unsinn, in Sylla!“, brummt Praiopio. – „In Boronsberg natürlich“, sagt Vod.',
  '„Wir fahren überall“, sagt Neroli. „Ihr werdet schon sehen, was ihr davon habt.“'];
 const POINTS=[5,3,1,0];
 // Pokal: Strecken in dieser Reihenfolge (Boronsberg folgt als 3. Rennen)
@@ -1191,7 +1191,7 @@ function syllaUpdate(dt){
     else{g.t+=dt;if(g.t>9){g.st=0;g.x=g.bx;g.y=g.by;g.h=0}}}
   hautNear=Math.hypot(player.x-hautD.x,player.y-hautD.y)<150;if(hautNear&&race.t-(race.hautC||-9)>3.5){race.hautC=race.t;SFX.curse()}
   jashNear=false;for(const k of karts)if(Math.hypot(k.x-jashD.x,k.y-jashD.y)<110)jashNear=true;
-  // Piraten jubeln besonders laut bei Priopio
+  // Piraten jubeln besonders laut bei Praiopio
   if(player.id==='priopio'&&S[player.idx].sec==='hafen'&&race.t-(race.prC||-9)>6&&race.started){race.prC=race.t;SFX.cheer()}
 }
 function syllaSprites(tt){

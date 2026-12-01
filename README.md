@@ -11,7 +11,7 @@ Fun-Racer im Stil von Wacky Wheels (1994) mit Vod von Boronsberg und seinen Gef�
   1. Basar von Malqis – Palast, Obstmarkt, Tiermarkt, Gewürz- und Teppichgasse
   2. Sandstrand von Sylla – Hafenpromenade, Holzstege mit Rampe, Kap mit Brandung, Geisterschiff, Ebbe-Abkürzung
   3. Boronsberg – Stadt, gräfliches Schloss (Empfangshalle, Waffenkammer, Speisesaal mit Fenstersprung), Landweg mit Garten
-- **8 Fahrer:** Vod, Neroli, Merida, Priopio, Alrigio, Dolgrin, Zarion, Muhalla – Fahrer und 3 Gegner frei wählbar
+- **8 Fahrer:** Vod, Neroli, Merida, Praiopio, Alrigio, Dolgrin, Zarion, Muhalla – Fahrer und 3 Gegner frei wählbar
 - **Extras aus Wunderlampen:** Ölkrug, brennendes Ölgefäß, Luftdschinn
 - **Schwierigkeit:** Anfänger oder Fortgeschritten
 
