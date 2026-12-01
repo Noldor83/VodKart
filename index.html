@@ -2001,5 +2001,24 @@ buildVehicleSprites();buildBackViews();buildNewDrivers();buildWorldSprites();bui
 resize();setState('title');requestAnimationFrame(frame);
 window.__g={get state(){return state},get race(){return race},get karts(){return karts},get player(){return player},startRace,setState,showResults,showPodium,titleTap,keys,N:()=>N,setSel:i=>selIdx=i,loadTrack,get cup(){return cup},setCup(){cup={i:0,pts:{},wins:{},last:{}}},showPreview,nextRace,get TRK(){return TRK}};
 </script>
+
+<script>
+/* Vollbild: beim ersten Antippen automatisch, danach per Knopf umschaltbar */
+(function(){
+ var d=document, el=d.documentElement, req=el.requestFullscreen||el.webkitRequestFullscreen;
+ if(!req) return;
+ var isFS=function(){ return !!(d.fullscreenElement||d.webkitFullscreenElement); };
+ var go=function(){ if(isFS()) return; try{ var p=req.call(el,{navigationUI:'hide'}); var lock=function(){ try{ var o=screen.orientation&&screen.orientation.lock&&screen.orientation.lock('landscape'); if(o&&o.catch) o.catch(function(){}); }catch(e){} }; if(p&&p.then) p.then(lock).catch(function(){}); else lock(); }catch(e){} };
+ var leave=function(){ try{ var f=d.exitFullscreen||d.webkitExitFullscreen; if(f&&isFS()) f.call(d); }catch(e){} };
+ var touch=('ontouchstart' in window)||navigator.maxTouchPoints>0, first=true;
+ d.addEventListener('pointerup',function(){ if(first&&touch){ first=false; go(); } },true);
+ var b=d.createElement('button'); b.id='fsBtn'; b.type='button'; b.title='Vollbild'; b.textContent='⛶';
+ b.style.cssText='position:fixed;left:50%;top:6px;transform:translateX(-50%);z-index:9999;width:38px;height:38px;min-height:0;padding:0;border-radius:10px;border:1px solid rgba(201,162,90,.7);background:rgba(15,10,12,.6);color:#f0dfb8;font:20px/1 sans-serif;cursor:pointer;opacity:.75';
+ b.addEventListener('click',function(e){ e.stopPropagation(); first=false; if(isFS()) leave(); else go(); });
+ var upd=function(){ b.textContent = isFS() ? '✕' : '⛶'; b.title = isFS() ? 'Vollbild beenden' : 'Vollbild'; };
+ d.addEventListener('fullscreenchange',upd); d.addEventListener('webkitfullscreenchange',upd);
+ (d.body||el).appendChild(b);
+})();
+</script>
 </body>
 </html>
