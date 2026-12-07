@@ -2020,5 +2020,11 @@ window.__g={get state(){return state},get race(){return race},get karts(){return
  (d.body||el).appendChild(b);
 })();
 </script>
+<style id="exitXcss">#exitX{position:fixed;right:max(8px,env(safe-area-inset-right));top:max(8px,env(safe-area-inset-top));z-index:2147483000;min-width:38px;height:38px;min-height:0;padding:0;border-radius:10px;border:1px solid rgba(201,162,90,.7);background:rgba(15,10,12,.6);color:#f2dfae;font:700 18px/1 system-ui,sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent;touch-action:manipulation}#exitX.arm{padding:0 12px;font-size:14px;background:rgba(122,44,24,.92)}#hTime{right:calc(3% + 46px) !important}</style>
+<script>(function(){try{var b=document.createElement('button'),t,U='https://pka83.github.io/Boronsberg-/';b.id='exitX';b.type='button';b.textContent='\u2715';b.title='Beenden (zur\u00fcck zur Startseite)';b.setAttribute('aria-label','Spiel beenden');
+function reset(){b.classList.remove('arm');b.textContent='\u2715';}
+['pointerdown','pointerup','mousedown','mouseup','touchstart','touchend','keydown','keyup'].forEach(function(n){b.addEventListener(n,function(e){e.stopPropagation();},{passive:true});});
+b.addEventListener('click',function(e){e.stopPropagation();e.preventDefault();if(b.classList.contains('arm')){location.href=U;return;}b.classList.add('arm');b.textContent='Beenden?';clearTimeout(t);t=setTimeout(reset,3000);b.blur();});
+document.body.appendChild(b);}catch(e){}})();</script>
 </body>
 </html>
